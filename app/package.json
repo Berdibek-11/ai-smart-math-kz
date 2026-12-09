@@ -1,0 +1,12 @@
+{
+  "name": "ai-smart-math-kz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI SMART MATH KZ local educational platform",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "test": "node --test"
+  }
+}

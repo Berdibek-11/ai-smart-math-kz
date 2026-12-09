@@ -1,0 +1,13 @@
+# Environment secrets
+app/.env
+app/.env.*
+!app/.env.example
+
+# Local database files
+app/data/*.sqlite
+app/data/*.sqlite-*
+
+# Dependencies and logs
+node_modules/
+app/node_modules/
+*.log
